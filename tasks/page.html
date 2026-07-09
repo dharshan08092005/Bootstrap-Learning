@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Document</title>
+  </head>
+  <body class="container-fluid px-0">
+    <div class="card">
+      <!-- header -->
+      <div class="card-header bg-dark text-light py-2 sticky-top">
+        <div class="row align-items-center">
+          <div class="col">
+            <h3 class="mb-0">Start Bootstrap</h3>
+          </div>
+
+          <div class="hamburger">=  </div>
+
+          <div class="col text-end" id="nav-links">
+            <a href="#" class="text-decoration-none text-white me-3">Home</a>
+            <a href="#" class="text-decoration-none text-white me-3">About</a>
+            <a href="#" class="text-decoration-none text-white me-3"
+              >Services</a
+            >
+            <a href="#" class="text-decoration-none text-white">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- body -->
+      <div class="card-body">
+        <div class="row gx-4 gy-4 mx-0 py-1">
+          <!-- sidebar -->
+          <div class="col-md-3">
+            <div class="h1">Shop Name</div>
+            <div class="list-group text-primary">
+              <div class="list-group-item p-2">Category 1</div>
+              <div class="list-group-item p-2">Category 2</div>
+              <div class="list-group-item p-2">Category 3</div>
+            </div>
+          </div>
+
+          <!-- items -->
+          <div class="col-md-9">
+            <!-- carousel -->
+            <div
+              id="carouselExampleControls"
+              class="carousel slide mb-4"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#carouselExampleControls"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#carouselExampleControls"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#carouselExampleControls"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3"
+                ></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="../img/faculty.jpg" class="d-block w-100" alt="" />
+                </div>
+
+                <div class="carousel-item">
+                  <img src="../img/roll.jpg" class="d-block w-100" alt="" />
+                </div>
+
+                <div class="carousel-item">
+                  <img src="../img/faculty.jpg" class="d-block w-100" alt="" />
+                </div>
+              </div>
+              
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExampleControls"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <!-- item card -->
+            <div class="row g-4">
+              <!-- card 1 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="../img/roll.jpg" class="card-img-top" alt="" />
+                  <div class="card-body">
+                    <h5 class="card-title text-primary">Item</h5>
+                    <h6>$24.44</h6>
+                    <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                  <div class="card-footer">★★★★★</div>
+                </div>
+              </div>
+              <!-- card 2 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="../img/roll.jpg" class="card-img-top" alt="" />
+                  <div class="card-body">
+                    <h5 class="card-title text-primary">Item</h5>
+                    <h6>$24.44</h6>
+                    <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                  <div class="card-footer">★★★★★</div>
+                </div>
+              </div>
+              <!-- card 3 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="../img/roll.jpg" class="card-img-top" alt="" />
+                  <div class="card-body">
+                    <h5 class="card-title text-primary">Item</h5>
+                    <h6>$24.44</h6>
+                    <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                  <div class="card-footer">★★★★★</div>
+                </div>
+              </div>
+              <!-- card 4 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="../img/roll.jpg" class="card-img-top" alt="" />
+                  <div class="card-body">
+                    <h5 class="card-title text-primary">Item</h5>
+                    <h6>$24.44</h6>
+                    <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                  <div class="card-footer">★★★★★</div>
+                </div>
+              </div>
+              <!-- card 5 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="../img/roll.jpg" class="card-img-top" alt="" />
+                  <div class="card-body">
+                    <h5 class="card-title text-primary">Item</h5>
+                    <h6>$24.44</h6>
+                    <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                  <div class="card-footer">★★★★★</div>
+                </div>
+              </div>
+              <!-- card 6 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="../img/roll.jpg" class="card-img-top" alt="" />
+                  <div class="card-body">
+                    <h5 class="card-title text-primary">Item</h5>
+                    <h6>$24.44</h6>
+                    <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                  <div class="card-footer">★★★★★</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer -->
+      <div class="card-footer bg-dark text-light text-center">
+        <small class="">Copyright &copy; Your Website 2017</small>
+      </div>
+    </div>
+  </body>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>
